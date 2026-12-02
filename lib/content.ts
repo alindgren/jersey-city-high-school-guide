@@ -49,7 +49,7 @@ export const sources: Source[] = [
     publisher: 'Jersey City Public Schools',
     url: 'https://4.files.edl.io/c81c/09/15/26/152526-13cfba05-3293-44d5-baa7-0d6d675a42db.pdf',
     reviewed: 'December 2, 2026',
-    note: 'September 15, 2026 letter from the assistant superintendent to families of Jersey City residents in non-public, parochial, private, and charter schools. For McNair and Infinity admission in September 2027, these students could take the PSAT 8/9 only on Saturday, October 24, 2026 at MS #7 (222 Laidlaw Avenue), registering through their own school by October 2 at 3:00 p.m. and paying the $26 fee by October 14. The district homepage linked it as “PSAT Admissions Testing” in November 2026.',
+    note: 'September 15, 2026 letter from the assistant superintendent to families of Jersey City residents in non-public, parochial, private, and charter schools. For McNair and Infinity admission in September 2027, these students could take the PSAT 8/9 only on Saturday, October 24, 2026 at MS #7 (222 Laidlaw Avenue), registering through their own school by October 2 at 3:00 p.m. and paying the $26 fee by October 14.',
   },
   {
     id: 'jcps-hip',
@@ -65,7 +65,7 @@ export const sources: Source[] = [
     publisher: 'Jersey City Public Schools',
     url: 'https://4.files.edl.io/fe20/08/05/26/103729-0632073d-1300-47c2-94cf-e55ab52f5e0b.pdf',
     reviewed: 'December 2, 2026',
-    note: 'Month-by-month calendar posted August 5, 2026. Lists virtual open houses from 6:30 to 8 p.m. for the high schools on December 2 and for JC Arts on December 9, 2026, and in-person open houses from 1:30 to 3 p.m. for the high schools on February 16 and for JC Arts on February 23, 2027. The district homepage events list showed the same December sessions and times on November 29, 2026.',
+    note: 'Month-by-month calendar posted August 5, 2026. Lists virtual open houses from 6:30 to 8 p.m. for the high schools on December 2 and for JC Arts on December 9, 2026, and in-person open houses from 1:30 to 3 p.m. for the high schools on February 16 and for JC Arts on February 23, 2027.',
   },
   {
     id: 'jcps-important-dates',
@@ -73,7 +73,7 @@ export const sources: Source[] = [
     publisher: 'Jersey City Public Schools',
     url: 'https://4.files.edl.io/8778/08/06/26/181617-ed589510-6210-4ce3-851a-8087e66ead70.pdf',
     reviewed: 'December 2, 2026',
-    note: 'Two-page summary posted August 6, 2026 and linked from the district homepage. Lists high-school open houses on September 24 (in person), December 2 (virtual), and February 16, 2027 (in person, 1:30–3 p.m., with a 12:45 p.m. dismissal for high schools only), and JC Arts open houses on September 30 (in person), December 9 (virtual), and February 23, 2027 (in person, 1:30–3 p.m.).',
+    note: 'Two-page summary posted August 6, 2026. Lists high-school open houses on September 24 (in person), December 2 (virtual), and February 16, 2027 (in person, 1:30–3 p.m., with a 12:45 p.m. dismissal for high schools only), and JC Arts open houses on September 30 (in person), December 9 (virtual), and February 23, 2027 (in person, 1:30–3 p.m.).',
   },
   {
     id: 'jcps-high-schools',
