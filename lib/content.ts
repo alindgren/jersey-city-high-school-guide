@@ -16,8 +16,8 @@ export const sources: Source[] = [
     title: 'McNair & Infinity admissions',
     publisher: 'Jersey City Public Schools / MS #7 counseling',
     url: 'https://sites.google.com/jcboe.org/ms-7-high-school-options/home/mcnair-infinity',
-    reviewed: 'November 30, 2026',
-    note: 'Most recently published application dates, selection weights, and recommendation guidance. As of November 30, 2026, it still shows the 2026–27 dates and lists the next application deadline as TBD.',
+    reviewed: 'December 2, 2026',
+    note: 'Most recently published application dates, selection weights, and recommendation guidance. As of December 2, 2026, it still shows the 2026–27 dates and lists the next application deadline as TBD.',
   },
   {
     id: 'jcboe-admissions-criteria',
@@ -44,12 +44,36 @@ export const sources: Source[] = [
     note: 'Local test guidance for the most recently completed admissions cycle.',
   },
   {
+    id: 'jcps-psat-letter',
+    title: 'PSAT 8/9 admissions testing letter for students outside JCPS',
+    publisher: 'Jersey City Public Schools',
+    url: 'https://4.files.edl.io/c81c/09/15/26/152526-13cfba05-3293-44d5-baa7-0d6d675a42db.pdf',
+    reviewed: 'December 2, 2026',
+    note: 'September 15, 2026 letter from the assistant superintendent to families of Jersey City residents in non-public, parochial, private, and charter schools. For McNair and Infinity admission in September 2027, these students could take the PSAT 8/9 only on Saturday, October 24, 2026 at MS #7 (222 Laidlaw Avenue), registering through their own school by October 2 at 3:00 p.m. and paying the $26 fee by October 14. The district homepage linked it as “PSAT Admissions Testing” in November 2026.',
+  },
+  {
     id: 'jcps-hip',
     title: 'JCPS High School Initiative Program application overview',
     publisher: 'Jersey City Public Schools / MS #7 counseling',
     url: 'https://sites.google.com/jcboe.org/ms-7-high-school-options/home/jersey-city-public-schools',
     reviewed: VERIFIED_DATE,
     note: 'Latest published HIP process, district academy choices, Innovation lottery, Liberty interview, and prior-cycle dates.',
+  },
+  {
+    id: 'jcps-district-calendar',
+    title: '2026–27 district calendar',
+    publisher: 'Jersey City Public Schools',
+    url: 'https://4.files.edl.io/fe20/08/05/26/103729-0632073d-1300-47c2-94cf-e55ab52f5e0b.pdf',
+    reviewed: 'December 2, 2026',
+    note: 'Month-by-month calendar posted August 5, 2026. Lists virtual open houses from 6:30 to 8 p.m. for the high schools on December 2 and for JC Arts on December 9, 2026, and in-person open houses from 1:30 to 3 p.m. for the high schools on February 16 and for JC Arts on February 23, 2027. The district homepage events list showed the same December sessions and times on November 29, 2026.',
+  },
+  {
+    id: 'jcps-important-dates',
+    title: '2026–27 district important dates',
+    publisher: 'Jersey City Public Schools',
+    url: 'https://4.files.edl.io/8778/08/06/26/181617-ed589510-6210-4ce3-851a-8087e66ead70.pdf',
+    reviewed: 'December 2, 2026',
+    note: 'Two-page summary posted August 6, 2026 and linked from the district homepage. Lists high-school open houses on September 24 (in person), December 2 (virtual), and February 16, 2027 (in person, 1:30–3 p.m., with a 12:45 p.m. dismissal for high schools only), and JC Arts open houses on September 30 (in person), December 9 (virtual), and February 23, 2027 (in person, 1:30–3 p.m.).',
   },
   {
     id: 'jcps-high-schools',
@@ -104,7 +128,7 @@ export const sources: Source[] = [
     title: 'High school admissions',
     publisher: 'Hudson County Schools of Technology',
     url: 'https://hcstonline.org/admissions/',
-    reviewed: 'November 30, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Official 2027–28 application deadlines, grade and residency eligibility, open houses, portfolio and audition requirements, and selection criteria.',
   },
   {
@@ -112,7 +136,7 @@ export const sources: Source[] = [
     title: 'Craig Guy Center shared-time admissions, 2027–28',
     publisher: 'Hudson County Schools of Technology',
     url: 'https://hcstonline.org/hcst-bayonne/cgcadmissions/',
-    reviewed: 'November 30, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Shared-time career program in Bayonne for full-time Hudson County residents in grade 8 on September 1, 2026. The application opens November 25 and is due December 9, 2026 at 4:00 p.m., school counselors submit by January 15, 2027, and transportation is the responsibility of the home school or student. Lists the eight majors and links the application form.',
   },
   {
@@ -160,7 +184,7 @@ export const sources: Source[] = [
     title: 'Saint Dominic Academy overview',
     publisher: 'Saint Dominic Academy',
     url: 'https://saintdoms.org/',
-    reviewed: 'November 30, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Current school profile and programs, and links to schedule tours, Coffee Talk and Tour visits, and DOMS for a Day student visits. Its events menu still lists MEDQUEST Experience Night, which was scheduled for November 18, 2026 (5:00–7:00 p.m.) and has passed. Earlier versions listed the September 27, 2026 fall open house and the October 27, 2026 “Blueprint: Your Academic Advantage” event (4:30–6:30 p.m.). No later general open house is posted.',
   },
   {
@@ -168,8 +192,8 @@ export const sources: Source[] = [
     title: 'MEDQUEST Experience Night registration',
     publisher: 'Saint Dominic Academy',
     url: 'https://saintdoms.fsenrollment.com/portal/public_calendars/medquest_experience_night',
-    reviewed: 'November 30, 2026',
-    note: 'Enrollment-portal registration calendar for the November 18, 2026 event for interested students and families, covering program demonstrations, hands-on learning, and the pathway toward a Medical Assisting Diploma. As of November 30, the calendar has no open slots.',
+    reviewed: 'December 2, 2026',
+    note: 'Enrollment-portal registration calendar for the November 18, 2026 event for interested students and families, covering program demonstrations, hands-on learning, and the pathway toward a Medical Assisting Diploma. As of December 2, the calendar has no open slots.',
   },
   {
     id: 'sda-coffee-talk',
@@ -184,7 +208,7 @@ export const sources: Source[] = [
     title: 'Admissions overview',
     publisher: 'Saint Dominic Academy',
     url: 'https://saintdoms.org/admissions/',
-    reviewed: 'October 19, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Confirmed December 15, 2026 priority application deadline for 2027–28, admissions director contact, and the application link.',
   },
   {
@@ -232,7 +256,7 @@ export const sources: Source[] = [
     title: 'Class of 2031 admissions dates',
     publisher: 'Saint Peter’s Prep',
     url: 'https://spprep.org/admissions/important-dates/',
-    reviewed: 'November 30, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Confirmed application, visit, open-house, HSPT, financial-aid, completion, and decision dates, plus a link to the transcript request form (COOP’s Ninth Grade Applicant Record).',
   },
   {
@@ -240,7 +264,7 @@ export const sources: Source[] = [
     title: '2026–2027 Cooperative Admissions HSPT important dates',
     publisher: 'Archdiocese of Newark / Diocese of Paterson COOP program',
     url: 'https://www.njcoopexam.org/docs/115-2026-IMPORTANT-DATES.pdf',
-    reviewed: 'November 30, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Official November 6, 2026 HSPT date, November 1–5 test admission letters, the November 14 makeup, and the originally published October registration deadlines for current eighth graders applying to participating Catholic high schools. Also lists December 9, 2026 for Ninth Grade Applicant Records to reach the high schools, January 11, 2027 for emailed HSPT results, and January 15, 2027 for high-school decision notifications. The online registration deadline was later extended; see the COOP homepage.',
   },
   {
@@ -248,15 +272,15 @@ export const sources: Source[] = [
     title: 'COOP/HSPT registration homepage',
     publisher: 'Archdiocese of Newark / Diocese of Paterson COOP program',
     url: 'https://www.njcoopexam.org/',
-    reviewed: 'November 30, 2026',
-    note: 'As of November 30, 2026, the homepage says online registration has ended and that score reports will be emailed to parents on January 11, 2027. It links the Important Dates sheet, the Ninth Grade Applicant Record and its instructions, the participating high schools, and a notice for students who missed both group tests. It no longer links the November 14 makeup or walk-in documents. Earlier, its linked letter-distribution sheet said test admission letters were emailed on November 1, and on November 13 the homepage said DePaul Catholic and Paramus Catholic were full for the makeup.',
+    reviewed: 'December 2, 2026',
+    note: 'As of December 2, 2026, the homepage says online registration has ended and that score reports will be emailed to parents on January 11, 2027. It links the Important Dates sheet, the Ninth Grade Applicant Record and its instructions, the participating high schools, and a notice for students who missed both group tests. It no longer links the November 14 makeup or walk-in documents. Earlier, its linked letter-distribution sheet said test admission letters were emailed on November 1, and on November 13 the homepage said DePaul Catholic and Paramus Catholic were full for the makeup.',
   },
   {
     id: 'coop-missed-tests',
     title: 'Students who missed both HSPT group tests',
     publisher: 'Archdiocese of Newark / Diocese of Paterson COOP program',
     url: 'https://www.njcoopexam.org/docs/128-MISSED-BOTH-TESTS.pdf',
-    reviewed: 'November 30, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Posted November 19, 2026. Students who did not take one of the November 2026 group tests should contact the high school they want to attend about other testing options. Some schools offer their own HSPT sessions for students who are new to the area, missed both tests, or are just deciding to apply; other schools may use different admission assessments.',
   },
   {
@@ -264,7 +288,7 @@ export const sources: Source[] = [
     title: 'Ninth Grade Applicant Record instructions',
     publisher: 'Archdiocese of Newark / Diocese of Paterson COOP program',
     url: 'https://www.njcoopexam.org/docs/122-2026_NINTH_APP_INSTRUCTIONS.pdf',
-    reviewed: 'November 30, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Posted September 21, 2026. Parents complete the release, student, and high-school-choice sections (up to three schools, in no order of preference) and give the form to the eighth-grade teacher, counselor, or principal. The elementary school completes the school record and must make sure each chosen high school receives a copy by December 9, 2026. The form is not returned to COOP.',
   },
   {
@@ -272,7 +296,7 @@ export const sources: Source[] = [
     title: 'Walk-in students: November 6, 2026 HSPT and November 14 makeup',
     publisher: 'Archdiocese of Newark / Diocese of Paterson COOP program',
     url: 'https://www.njcoopexam.org/docs/124-2026-WALKIN-DIRECTIONS.pdf',
-    reviewed: 'November 30, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Posted October 28, 2026, and no longer linked from the COOP homepage after the November 14 makeup. How unregistered eighth graders can take the HSPT as walk-ins: call the test site ahead, complete the walk-in application, and pay $95 (or $105 at the November 14 makeup) by cash, bank check, or money order. Walk-ins cannot receive extended time.',
   },
   {
@@ -288,7 +312,7 @@ export const sources: Source[] = [
     title: 'HSPT makeup test, November 14, 2026',
     publisher: 'Archdiocese of Newark / Diocese of Paterson COOP program',
     url: 'https://www.njcoopexam.org/docs/120-2026-MAKEUP-TEST-FOR-REGISTERED-STUDENTS-minus-depaul.pdf',
-    reviewed: 'November 30, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Reposted at a new address on November 12, 2026, and no longer linked from the COOP homepage after the makeup. Makeup times, the three remaining makeup sites (Hudson Catholic is the only one in Jersey City; DePaul Catholic and Paramus Catholic no longer appear), the $10 makeup fee, and instructions for registered students, who should call the site starting Monday, November 9, and not before.',
   },
   {
@@ -336,7 +360,7 @@ export const sources: Source[] = [
     title: '2027–28 application and lottery',
     publisher: 'BelovED Community Charter School',
     url: 'https://www.belovedccs.org/apps/pages/index.jsp?uREC_ID=637067&type=d',
-    reviewed: 'November 13, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Open 2027–28 online and paper applications, the October 15 opening and January 15 deadline, annual lottery, and wait-list policy.',
   },
   {
@@ -344,7 +368,7 @@ export const sources: Source[] = [
     title: '2027–28 paper application (English)',
     publisher: 'BelovED Community Charter School',
     url: 'https://cdnsm5-ss14.sharpschool.com/UserFiles/Servers/Server_11798593/File/Applications/2027-2028/Application%202027-28%20English.pdf',
-    reviewed: 'November 13, 2026',
+    reviewed: 'December 2, 2026',
     note: 'January 15, 2027 initial application deadline, January 19, 2027 lottery if a grade has more applications than seats, wait-list rule for later applicants, and lottery results by email and on the school website.',
   },
   {
@@ -352,7 +376,7 @@ export const sources: Source[] = [
     title: 'Open houses',
     publisher: 'BelovED Community Charter School',
     url: 'https://www.belovedccs.org/apps/pages/index.jsp?uREC_ID=637067&type=d&termREC_ID=&pREC_ID=1214585',
-    reviewed: 'November 13, 2026',
+    reviewed: 'December 2, 2026',
     note: 'Published 2026–27 open-house schedule by grade band. After the October 22, 2026 virtual session, the only grades 9–12 open house listed is the January 28, 2027 in-person session; no appointment required.',
   },
   {
@@ -407,6 +431,7 @@ export const schools: School[] = [
     admissions: [
       'On August 27, 2026, the Jersey City Board of Education approved revised McNair and Infinity admissions criteria for applications for the 2027–28 school year. The revision ends the practice of dividing applications by race, following a July 2026 agreement with the U.S. Department of Justice. The revised criteria have not been published yet, so ask JCPS whether any of the weights below have changed.',
       'The latest published formula (2026–27 cycle) weights PSAT 8/9 scores at 40% and grades from grades 6–8 at 40%.',
+      'A September 15, 2026 JCPS letter confirms that the PSAT 8/9 is part of the application for McNair and Infinity entry in September 2027. Jersey City residents at charter, Catholic, private, and other non-public schools could take it only on Saturday, October 24, 2026 at MS #7.',
       'Teacher recommendations account for 10%; attendance and extracurricular activities account for 5% each.',
       'The most recent cycle opened November 26, 2025, closed December 23, and sent decisions January 23, 2026. Those dates are a planning reference—not confirmed 2027–28 deadlines.',
       'Use a personal family email for the application and line up three teachers who know the student well, following the latest JCPS counseling guidance.',
@@ -423,7 +448,7 @@ export const schools: School[] = [
       { label: 'School model', value: 'Grades 9–12' },
       { label: 'Defining strength', value: 'Academic breadth' },
     ],
-    sourceIds: ['jcps-admissions', 'jcboe-admissions-criteria', 'doj-mcnair', 'jcps-psat', 'college-board', 'nj-performance'],
+    sourceIds: ['jcps-admissions', 'jcboe-admissions-criteria', 'doj-mcnair', 'jcps-psat', 'jcps-psat-letter', 'college-board', 'nj-performance'],
   },
   {
     slug: 'infinity-institute',
@@ -444,6 +469,7 @@ export const schools: School[] = [
       'Infinity and McNair use one shared selective admissions framework in the latest JCPS guidance.',
       'On August 27, 2026, the Board of Education approved revised admissions criteria for McNair and Infinity for applications for the 2027–28 school year, removing the division of applications by race. The revised criteria are not yet published.',
       'The latest published weighting (2026–27 cycle) is 40% PSAT 8/9, 40% grades, 10% teacher recommendations, 5% attendance, and 5% extracurricular activities. Confirm whether it still applies once JCPS publishes the revised criteria.',
+      'JCPS’s September 15, 2026 letter confirms the PSAT 8/9 is still part of the application for September 2027 entry. Jersey City residents outside JCPS could take it only on October 24, 2026 at MS #7.',
       'Because Infinity begins in grade 6, some students are already enrolled before high school; families should ask how many external grade-9 seats are expected.',
       'The prior application window ran November 26–December 23, 2025. Treat that only as an advance-planning guide.',
     ],
@@ -459,7 +485,7 @@ export const schools: School[] = [
       { label: 'School model', value: 'Grades 6–12' },
       { label: 'Defining strength', value: 'Small community' },
     ],
-    sourceIds: ['jcps-admissions', 'jcboe-admissions-criteria', 'jcps-psat', 'college-board', 'nj-performance'],
+    sourceIds: ['jcps-admissions', 'jcboe-admissions-criteria', 'jcps-psat', 'jcps-psat-letter', 'college-board', 'nj-performance'],
   },
   {
     slug: 'innovation-high',
@@ -549,7 +575,7 @@ export const schools: School[] = [
     admissions: [
       'The student must be in grade 8 as of September 1, 2026, and the student and parent/guardian must be full-time Hudson County residents.',
       'HCST uses one application process for all its full-time programs; families may list a second-choice major, but HCST notes offers are rarely made through that option.',
-      'For 2027–28 the application opens October 5, 2026 at 4:00 p.m. and is due November 13; teacher recommendations are due November 30, and school-counselor submissions and the required student portfolio are both due December 23, 2026.',
+      'For 2027–28 the application opened October 5, 2026 at 4:00 p.m. and closed November 13; teacher recommendations were due November 30, and school-counselor submissions and the required student portfolio are both due December 23, 2026.',
       'Applications are reviewed on academic record, attendance, a teacher recommendation, an essay, the student portfolio (link emailed November 16), and an audition for qualifying majors (December 5 or 12, 2026). High Tech open houses are September 29–30, 2026 at 5:30 p.m.',
     ],
     academics: [
@@ -584,7 +610,7 @@ export const schools: School[] = [
     admissions: [
       'County Prep and High Tech share one HCST application process for 2027–28.',
       'Applicants must be in grade 8 as of September 1, 2026 and be full-time Hudson County residents, and the chosen CTE major is a core placement factor—so study programs before submitting preferences.',
-      'The application opens October 5, 2026 at 4:00 p.m. and is due November 13; teacher recommendations are due November 30, and school-counselor submissions and the required student portfolio are both due December 23, 2026.',
+      'The application opened October 5, 2026 at 4:00 p.m. and closed November 13; teacher recommendations were due November 30, and school-counselor submissions and the required student portfolio are both due December 23, 2026.',
       'County Prep open houses are September 22, 24, and October 1, 2026 at 5:00 p.m.; auditions for qualifying majors are December 5 or 12, 2026.',
     ],
     academics: [
@@ -921,6 +947,14 @@ export const timeline: TimelineItem[] = [
     sourceId: 'coop-registration',
   },
   {
+    date: 'Saturday, October 24',
+    title: 'JCPS PSAT 8/9 session for students outside JCPS',
+    body: 'This session has passed. For McNair and Infinity admission in September 2027, JCPS gave the PSAT 8/9 to Jersey City residents at charter, Catholic, private, and other non-public schools only on this date, at MS #7 (222 Laidlaw Avenue). Students registered through their own school by October 2. JCPS called this the only opportunity for these students, so if your child missed it, contact JCPS before the application window opens to ask how that affects an application.',
+    schools: ['McNair', 'Infinity'],
+    status: 'Confirmed',
+    sourceId: 'jcps-psat-letter',
+  },
+  {
     date: 'Tuesday, October 27 · 4:30–6:30 p.m.',
     title: 'Saint Dominic Academy “Blueprint” open house',
     body: 'This evening event has passed. It offered time with admissions, a campus tour, and an overview of academics, leadership, and the Pre-Med Pathway. Ask admissions for the class-of-2031 HSPT, application, scholarship, and financial-aid calendar.',
@@ -985,12 +1019,28 @@ export const timeline: TimelineItem[] = [
     sourceId: 'hcst-cgc-admissions',
   },
   {
+    date: 'Wednesday, December 2 · 6:30–8 p.m.',
+    title: 'JCPS high schools virtual open house',
+    body: 'The 2026–27 district calendar sets a virtual open house for Jersey City’s public high schools on this evening. The calendar does not include a joining link, so ask your middle-school counselor or JCPS how to attend. If you miss it, the district’s in-person high-school open house is Tuesday, February 16, 2027.',
+    schools: ['JCPS high schools'],
+    status: 'Confirmed',
+    sourceId: 'jcps-district-calendar',
+  },
+  {
     date: 'Wednesday, December 9',
     title: 'Ninth Grade Applicant Record due at Catholic high schools',
     body: 'COOP’s calendar says this transcript form must reach each chosen high school by December 9. Parents fill in the release, student, and high-school-choice sections (up to three schools, in no order of preference) and give it to the eighth-grade teacher, counselor, or principal. The school completes its section and mails a copy to each high school. Do not send it to COOP. Ask your eighth-grade school now if you have not handed it in.',
     schools: ['Saint Peter’s Prep', 'Hudson Catholic', 'Saint Dominic'],
     status: 'Confirmed',
     sourceId: 'coop-applicant-record',
+  },
+  {
+    date: 'Wednesday, December 9 · 6:30–8 p.m.',
+    title: 'JC Arts virtual open house',
+    body: 'JCPS lists a separate virtual open house for the Jersey City Arts program, whose visual art, theater, vocal music, and instrumental music pathways have used portfolios, interviews, or auditions. In the latest cycle, JC Arts was a choice on the HIP application. An in-person JC Arts open house follows on Tuesday, February 23, 2027, 1:30–3 p.m.',
+    schools: ['JC Arts'],
+    status: 'Confirmed',
+    sourceId: 'jcps-district-calendar',
   },
   {
     date: 'Friday, December 11',
@@ -1055,6 +1105,14 @@ export const timeline: TimelineItem[] = [
     schools: ['Innovation', 'Liberty', 'JCPS academies'],
     status: 'Expected',
     sourceId: 'jcps-hip',
+  },
+  {
+    date: 'Tuesday, February 16, 2027 · 1:30–3 p.m.',
+    title: 'JCPS high schools in-person open house',
+    body: 'District high schools dismiss students at 12:45 p.m. this day and hold in-person open houses from 1:30 to 3 p.m. JC Arts holds its in-person open house on Tuesday, February 23, 1:30–3 p.m. Last cycle’s HIP application ran February 2–27, so these visits may fall inside the 2027–28 application window; check the deadline once JCPS posts the HIP calendar rather than waiting for the visit.',
+    schools: ['JCPS high schools', 'JC Arts'],
+    status: 'Confirmed',
+    sourceId: 'jcps-important-dates',
   },
   {
     date: 'Winter 2027',
